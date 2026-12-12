@@ -15,7 +15,7 @@ Each folder contains:
 - `solution.py` — the code I submitted to LeetCode
 - `test_solution.py` — my local tests (normal cases + edge cases)
 - `README.md` — explanation, trace, correctness, complexity, LeetCode Accepted link and video link
-- `accepted.jpg` — screenshot of the Accepted result on LeetCode
+- `accepted.png` — screenshot of the Accepted result on LeetCode
 
 ## How to run the tests
 

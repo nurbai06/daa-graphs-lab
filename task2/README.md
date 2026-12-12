@@ -124,7 +124,7 @@ All tests pass.
 
 - LeetCode result: **Accepted** (Python3, submitted 12 Dec 2026)
 
-  ![LeetCode Accepted](accepted.jpg)
+  ![LeetCode Accepted](accepted.png)
 
 - Submission link: https://leetcode.com/submissions/detail/2215584031/
   (my submissions list for this problem: https://leetcode.com/problems/rotting-oranges/submissions/2215584031/)
