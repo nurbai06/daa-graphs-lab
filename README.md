@@ -28,4 +28,4 @@ python task3/test_solution.py
 ## References
 
 - LeetCode problem statements (links above), Python `collections.deque` docs.
-- AI assistance: Claude (Anthropic) was used while preparing this lab.
+
