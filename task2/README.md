@@ -128,4 +128,4 @@ All tests pass.
 
 - Submission link: https://leetcode.com/submissions/detail/2215584031/
   (my submissions list for this problem: https://leetcode.com/problems/rotting-oranges/submissions/2215584031/)
-- Screen-sharing video (3–5 min): VIDEO_LINK_HERE
+- Screen-sharing video (3–5 min): [Task 2 video (Google Drive)](https://drive.google.com/file/d/1GGqAsAz1sKdyWmy8uCBwI9rdBL4GPfhI/view?usp=sharing)
