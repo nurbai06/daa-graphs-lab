@@ -131,4 +131,4 @@ All tests pass.
 
 - Submission link: https://leetcode.com/submissions/detail/2215583628/
   (my submissions list for this problem: https://leetcode.com/problems/number-of-islands/submissions/2215583628/)
-- Screen-sharing video (3–5 min): VIDEO_LINK_HERE
+- Screen-sharing video (3–5 min): [Task 1 video (Google Drive)](https://drive.google.com/file/d/1_BuZj2ztWhBUAjGK_1UIuViwD5bN8Y2F/view?usp=sharing)
