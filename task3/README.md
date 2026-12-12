@@ -124,4 +124,4 @@ All tests pass.
 
 - Submission link: https://leetcode.com/submissions/detail/2215584337/
   (my submissions list for this problem: https://leetcode.com/problems/course-schedule/submissions/2215584337/)
-- Screen-sharing video (3–5 min): VIDEO_LINK_HERE
+- Screen-sharing video (3–5 min): [Task 3 video (Google Drive)](https://drive.google.com/file/d/1ksP5JlTePtE9gkUUI5cfOC4GBjfcUxFH/view?usp=sharing)
