@@ -119,9 +119,9 @@ All tests pass.
 ## 8. LeetCode Accepted evidence and video
 
 - LeetCode result: **Accepted** (Python3, submitted 12 Dec 2026)
+
+  ![LeetCode Accepted](accepted.jpg)
+
 - Submission link: https://leetcode.com/submissions/detail/2215584337/
   (my submissions list for this problem: https://leetcode.com/problems/course-schedule/submissions/2215584337/)
 - Screen-sharing video (3–5 min): VIDEO_LINK_HERE
-
----
-*References: LeetCode problem page, Python `collections.deque` docs. AI assistance: Claude (Anthropic) helped prepare the code and explanation; I tested and understand it.*
