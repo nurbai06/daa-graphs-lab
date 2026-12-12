@@ -15,6 +15,7 @@ Each folder contains:
 - `solution.py` — the code I submitted to LeetCode
 - `test_solution.py` — my local tests (normal cases + edge cases)
 - `README.md` — explanation, trace, correctness, complexity, LeetCode Accepted link and video link
+- `accepted.jpg` — screenshot of the Accepted result on LeetCode
 
 ## How to run the tests
 
@@ -24,8 +25,7 @@ python task2/test_solution.py
 python task3/test_solution.py
 ```
 
-## References and AI assistance
+## References
 
-- LeetCode problem statements (links above).
-- Python documentation for `collections.deque`.
-- I used an AI assistant (Claude, by Anthropic) to help prepare the code, explanations and video plan. I tested the code myself, submitted it on LeetCode, and I can explain every line.
+- LeetCode problem statements (links above), Python `collections.deque` docs.
+- AI assistance: Claude (Anthropic) was used while preparing this lab.
